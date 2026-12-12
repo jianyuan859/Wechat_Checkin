@@ -1,0 +1,84 @@
+<!-- pages/stage/stage.wxml —— 阶段闯关列表 -->
+<!-- view：页面根容器，.page 提供统一左右留白与底部安全区 -->
+<view class="page">
+
+  <!-- 头部卡：语种名 + 当前母语（决定译文语言） -->
+  <view class="card head">
+    <view class="row">
+      <!-- col：纵向排列（标题在上、说明在下） -->
+      <view class="col gap8">
+        <text class="title">{{langName}}</text>
+        <text class="muted">通过阶段考试即可解锁下一阶段</text>
+      </view>
+      <!-- 右侧小卡片：显示译文语种 -->
+      <view class="native">
+        <text class="tiny">译文</text>
+        <text class="native-name">{{nativeName}}</text>
+      </view>
+    </view>
+  </view>
+
+  <!-- 阶段列表：stages 由 JS 按「解锁/通过」状态加工好后下发 -->
+  <!-- wx:key="id"：用阶段 id 做唯一标识 -->
+  <!-- 未解锁时追加 locked 类名，整卡变灰 -->
+  <view
+    wx:for="{{stages}}"
+    wx:key="id"
+    class="card stage-card {{item.unlocked ? '' : 'locked'}}"
+  >
+    <view class="row">
+      <view class="col gap8">
+        <!-- gap12：子项间距 12rpx，让阶段名和状态标签不贴太近 -->
+        <view class="row gap12">
+          <text class="stage-name">{{item.name}}</text>
+          <!-- stateClass / stateText 由 JS 算好：已通过 / 可练习 / 未解锁 -->
+          <text class="{{item.stateClass}}">{{item.stateText}}</text>
+        </view>
+        <text class="tiny">{{item.subtitle}}</text>
+      </view>
+      <!-- wx:if 取反：只有锁住的阶段才显示小锁图标 -->
+      <text wx:if="{{!item.unlocked}}" class="lock">🔒</text>
+    </view>
+
+    <!-- 元信息行：练习句数、考试句数、通过线 -->
+    <view class="meta">
+      <text class="tiny">练习句 {{item.total}} 条 · 考试 {{item.examTotal}} 句 · 通过线 {{item.passLine}}</text>
+    </view>
+
+    <!-- 只有解锁后才展示练习数据，锁住的阶段这一整块不渲染 -->
+    <view wx:if="{{item.unlocked}}" class="stat">
+      <view class="row">
+        <text class="tiny">已练 {{item.myCount}} 次 · 平均 {{item.avg}} 分</text>
+        <text class="tiny">考试最高 {{item.best}} 分</text>
+      </view>
+      <!-- 进度条轨道 -->
+      <view class="bar">
+        <!-- 填充条宽度 = 平均分；已通过的阶段用绿色，否则用主题靛蓝 -->
+        <view class="bar-inner" style="width: {{item.avg}}%; background: {{item.passed ? '#16A34A' : '#4F46E5'}}"></view>
+      </view>
+      <!-- 通过日期只在已通过时出现 -->
+      <text wx:if="{{item.passed}}" class="tiny">通过于 {{item.passedAt}}</text>
+    </view>
+
+    <!-- 操作区：两个按钮都带 data-* 参数，JS 里从 dataset 取阶段 id 与解锁状态 -->
+    <view class="actions">
+      <!-- button：点击进入练习页；small 是小尺寸变体 -->
+      <button
+        class="btn ghost small"
+        data-id="{{item.id}}"
+        data-unlocked="{{item.unlocked}}"
+        bindtap="goPractice"
+      >{{item.passed ? '继续练习' : '开始练习'}}</button>
+      <!-- 第二个按钮：进入考试页；按钮文案随是否通过切换 -->
+      <button
+        class="btn primary small"
+        data-id="{{item.id}}"
+        data-unlocked="{{item.unlocked}}"
+        bindtap="goExam"
+      >{{item.passed ? '重新考试' : '参加考试'}}</button>
+    </view>
+  </view>
+
+  <!-- 底部提示：说明考试与练习题库是分开的 -->
+  <view class="tip">考试用独立题库，和练习句不混用；考试中途不能听示范音。</view>
+</view>

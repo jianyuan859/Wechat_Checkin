@@ -1,0 +1,1982 @@
+[
+  {
+    "lang": "en",
+    "stage": "L1",
+    "id": "en-L1-01",
+    "text": "Hello, nice to meet you."
+  },
+  {
+    "lang": "en",
+    "stage": "L1",
+    "id": "en-L1-02",
+    "text": "Good morning, how are you today?"
+  },
+  {
+    "lang": "en",
+    "stage": "L1",
+    "id": "en-L1-03",
+    "text": "My name is Lily and I am from China."
+  },
+  {
+    "lang": "en",
+    "stage": "L1",
+    "id": "en-L1-04",
+    "text": "I work as a designer in a small company."
+  },
+  {
+    "lang": "en",
+    "stage": "L1",
+    "id": "en-L1-05",
+    "text": "This is my first time in this city."
+  },
+  {
+    "lang": "en",
+    "stage": "L1",
+    "id": "en-L1-06",
+    "text": "Let me introduce my colleague to you."
+  },
+  {
+    "lang": "en",
+    "stage": "L1",
+    "id": "en-L1-07",
+    "text": "I am learning English for my new job."
+  },
+  {
+    "lang": "en",
+    "stage": "L1",
+    "id": "en-L1-08",
+    "text": "Nice talking to you, see you later."
+  },
+  {
+    "lang": "en",
+    "stage": "L1",
+    "id": "en-L1-EX-01",
+    "text": "Good afternoon, my name is Chen."
+  },
+  {
+    "lang": "en",
+    "stage": "L1",
+    "id": "en-L1-EX-02",
+    "text": "I am a student at this university."
+  },
+  {
+    "lang": "en",
+    "stage": "L1",
+    "id": "en-L1-EX-03",
+    "text": "How do you spell your last name?"
+  },
+  {
+    "lang": "en",
+    "stage": "L2",
+    "id": "en-L2-01",
+    "text": "What time is it now?"
+  },
+  {
+    "lang": "en",
+    "stage": "L2",
+    "id": "en-L2-02",
+    "text": "The meeting starts at nine in the morning."
+  },
+  {
+    "lang": "en",
+    "stage": "L2",
+    "id": "en-L2-03",
+    "text": "I usually get up at seven o clock."
+  },
+  {
+    "lang": "en",
+    "stage": "L2",
+    "id": "en-L2-04",
+    "text": "The train leaves at half past eight."
+  },
+  {
+    "lang": "en",
+    "stage": "L2",
+    "id": "en-L2-05",
+    "text": "It took me three hours to finish the report."
+  },
+  {
+    "lang": "en",
+    "stage": "L2",
+    "id": "en-L2-06",
+    "text": "The movie begins in ten minutes."
+  },
+  {
+    "lang": "en",
+    "stage": "L2",
+    "id": "en-L2-07",
+    "text": "I have been waiting for about twenty minutes."
+  },
+  {
+    "lang": "en",
+    "stage": "L2",
+    "id": "en-L2-08",
+    "text": "We have two cats and a dog at home."
+  },
+  {
+    "lang": "en",
+    "stage": "L2",
+    "id": "en-L2-EX-01",
+    "text": "The shop opens at ten and closes at nine."
+  },
+  {
+    "lang": "en",
+    "stage": "L2",
+    "id": "en-L2-EX-02",
+    "text": "My birthday is on the fifth of May."
+  },
+  {
+    "lang": "en",
+    "stage": "L2",
+    "id": "en-L2-EX-03",
+    "text": "There are thirty students in our class."
+  },
+  {
+    "lang": "en",
+    "stage": "L3",
+    "id": "en-L3-01",
+    "text": "I would like a glass of water."
+  },
+  {
+    "lang": "en",
+    "stage": "L3",
+    "id": "en-L3-02",
+    "text": "How much does this cost?"
+  },
+  {
+    "lang": "en",
+    "stage": "L3",
+    "id": "en-L3-03",
+    "text": "I would like to book a table for two at seven."
+  },
+  {
+    "lang": "en",
+    "stage": "L3",
+    "id": "en-L3-04",
+    "text": "The restaurant is famous for its local dishes."
+  },
+  {
+    "lang": "en",
+    "stage": "L3",
+    "id": "en-L3-05",
+    "text": "Could I have the bill, please?"
+  },
+  {
+    "lang": "en",
+    "stage": "L3",
+    "id": "en-L3-06",
+    "text": "Do you have this in a larger size?"
+  },
+  {
+    "lang": "en",
+    "stage": "L3",
+    "id": "en-L3-07",
+    "text": "I am just looking, thank you."
+  },
+  {
+    "lang": "en",
+    "stage": "L3",
+    "id": "en-L3-08",
+    "text": "This coffee is too hot for me."
+  },
+  {
+    "lang": "en",
+    "stage": "L3",
+    "id": "en-L3-EX-01",
+    "text": "Can I pay by card?"
+  },
+  {
+    "lang": "en",
+    "stage": "L3",
+    "id": "en-L3-EX-02",
+    "text": "The food here is delicious but a bit expensive."
+  },
+  {
+    "lang": "en",
+    "stage": "L3",
+    "id": "en-L3-EX-03",
+    "text": "I would like a cup of hot tea, please."
+  },
+  {
+    "lang": "en",
+    "stage": "L4",
+    "id": "en-L4-01",
+    "text": "Where is the nearest bus stop?"
+  },
+  {
+    "lang": "en",
+    "stage": "L4",
+    "id": "en-L4-02",
+    "text": "Could you tell me how to get to the subway station?"
+  },
+  {
+    "lang": "en",
+    "stage": "L4",
+    "id": "en-L4-03",
+    "text": "How do I get to the train station?"
+  },
+  {
+    "lang": "en",
+    "stage": "L4",
+    "id": "en-L4-04",
+    "text": "It takes about ten minutes on foot."
+  },
+  {
+    "lang": "en",
+    "stage": "L4",
+    "id": "en-L4-05",
+    "text": "Turn left at the second traffic light."
+  },
+  {
+    "lang": "en",
+    "stage": "L4",
+    "id": "en-L4-06",
+    "text": "I am looking for the city library."
+  },
+  {
+    "lang": "en",
+    "stage": "L4",
+    "id": "en-L4-07",
+    "text": "The bus is crowded at this hour."
+  },
+  {
+    "lang": "en",
+    "stage": "L4",
+    "id": "en-L4-08",
+    "text": "Is it far from here?"
+  },
+  {
+    "lang": "en",
+    "stage": "L4",
+    "id": "en-L4-EX-01",
+    "text": "Excuse me, where is the nearest bank?"
+  },
+  {
+    "lang": "en",
+    "stage": "L4",
+    "id": "en-L4-EX-02",
+    "text": "You can take the number five bus."
+  },
+  {
+    "lang": "en",
+    "stage": "L4",
+    "id": "en-L4-EX-03",
+    "text": "It is a five minute walk from the station."
+  },
+  {
+    "lang": "en",
+    "stage": "L5",
+    "id": "en-L5-01",
+    "text": "I have a meeting at three this afternoon."
+  },
+  {
+    "lang": "en",
+    "stage": "L5",
+    "id": "en-L5-02",
+    "text": "The project was delayed because of the heavy rain."
+  },
+  {
+    "lang": "en",
+    "stage": "L5",
+    "id": "en-L5-03",
+    "text": "Please let me know if you need any help."
+  },
+  {
+    "lang": "en",
+    "stage": "L5",
+    "id": "en-L5-04",
+    "text": "I am not sure whether I can finish it by Friday."
+  },
+  {
+    "lang": "en",
+    "stage": "L5",
+    "id": "en-L5-05",
+    "text": "Let me explain the main idea in a simple way."
+  },
+  {
+    "lang": "en",
+    "stage": "L5",
+    "id": "en-L5-06",
+    "text": "We should leave earlier to avoid the traffic."
+  },
+  {
+    "lang": "en",
+    "stage": "L5",
+    "id": "en-L5-07",
+    "text": "Thank you for reminding me about the deadline."
+  },
+  {
+    "lang": "en",
+    "stage": "L5",
+    "id": "en-L5-08",
+    "text": "I usually review my notes before the class begins."
+  },
+  {
+    "lang": "en",
+    "stage": "L5",
+    "id": "en-L5-EX-01",
+    "text": "The library is quiet, so we can study there."
+  },
+  {
+    "lang": "en",
+    "stage": "L5",
+    "id": "en-L5-EX-02",
+    "text": "Our team will finish the design by next week."
+  },
+  {
+    "lang": "en",
+    "stage": "L5",
+    "id": "en-L5-EX-03",
+    "text": "Could you send me the file again?"
+  },
+  {
+    "lang": "en",
+    "stage": "L6",
+    "id": "en-L6-01",
+    "text": "Hello, this is Wang speaking. May I speak to Mr Li?"
+  },
+  {
+    "lang": "en",
+    "stage": "L6",
+    "id": "en-L6-02",
+    "text": "I would like to make an appointment for tomorrow morning."
+  },
+  {
+    "lang": "en",
+    "stage": "L6",
+    "id": "en-L6-03",
+    "text": "Could you hold on for a moment, please?"
+  },
+  {
+    "lang": "en",
+    "stage": "L6",
+    "id": "en-L6-04",
+    "text": "I am sorry, I dialed the wrong number."
+  },
+  {
+    "lang": "en",
+    "stage": "L6",
+    "id": "en-L6-05",
+    "text": "Can you hear me clearly?"
+  },
+  {
+    "lang": "en",
+    "stage": "L6",
+    "id": "en-L6-06",
+    "text": "I will call you back in ten minutes."
+  },
+  {
+    "lang": "en",
+    "stage": "L6",
+    "id": "en-L6-07",
+    "text": "The doctor is fully booked this afternoon."
+  },
+  {
+    "lang": "en",
+    "stage": "L6",
+    "id": "en-L6-08",
+    "text": "Please leave a message after the tone."
+  },
+  {
+    "lang": "en",
+    "stage": "L6",
+    "id": "en-L6-EX-01",
+    "text": "I would like to cancel my appointment."
+  },
+  {
+    "lang": "en",
+    "stage": "L6",
+    "id": "en-L6-EX-02",
+    "text": "Sorry, could you speak a little louder?"
+  },
+  {
+    "lang": "en",
+    "stage": "L6",
+    "id": "en-L6-EX-03",
+    "text": "I am calling about the job advertisement."
+  },
+  {
+    "lang": "en",
+    "stage": "L7",
+    "id": "en-L7-01",
+    "text": "In my opinion, learning by doing is the fastest way to improve."
+  },
+  {
+    "lang": "en",
+    "stage": "L7",
+    "id": "en-L7-02",
+    "text": "She likes coffee, but I prefer tea."
+  },
+  {
+    "lang": "en",
+    "stage": "L7",
+    "id": "en-L7-03",
+    "text": "I would rather stay at home than go out tonight."
+  },
+  {
+    "lang": "en",
+    "stage": "L7",
+    "id": "en-L7-04",
+    "text": "This book changed the way I think about time."
+  },
+  {
+    "lang": "en",
+    "stage": "L7",
+    "id": "en-L7-05",
+    "text": "I am not entirely convinced by his explanation."
+  },
+  {
+    "lang": "en",
+    "stage": "L7",
+    "id": "en-L7-06",
+    "text": "What impressed me most was the ending of the film."
+  },
+  {
+    "lang": "en",
+    "stage": "L7",
+    "id": "en-L7-07",
+    "text": "I prefer to work in the morning, not at night."
+  },
+  {
+    "lang": "en",
+    "stage": "L7",
+    "id": "en-L7-08",
+    "text": "Honestly, I found the lecture a bit difficult to follow."
+  },
+  {
+    "lang": "en",
+    "stage": "L7",
+    "id": "en-L7-EX-01",
+    "text": "I think reading is more useful than watching short videos."
+  },
+  {
+    "lang": "en",
+    "stage": "L7",
+    "id": "en-L7-EX-02",
+    "text": "Everyone has a different way of learning."
+  },
+  {
+    "lang": "en",
+    "stage": "L7",
+    "id": "en-L7-EX-03",
+    "text": "That is an interesting point of view."
+  },
+  {
+    "lang": "en",
+    "stage": "L8",
+    "id": "en-L8-01",
+    "text": "Yesterday I finished a small project and felt proud of myself."
+  },
+  {
+    "lang": "en",
+    "stage": "L8",
+    "id": "en-L8-02",
+    "text": "Reading before bed helps me relax after a long day."
+  },
+  {
+    "lang": "en",
+    "stage": "L8",
+    "id": "en-L8-03",
+    "text": "I often listen to podcasts while walking to work."
+  },
+  {
+    "lang": "en",
+    "stage": "L8",
+    "id": "en-L8-04",
+    "text": "Living in a foreign country taught me to be more patient."
+  },
+  {
+    "lang": "en",
+    "stage": "L8",
+    "id": "en-L8-05",
+    "text": "The weather forecast says it will rain tomorrow."
+  },
+  {
+    "lang": "en",
+    "stage": "L8",
+    "id": "en-L8-06",
+    "text": "We took a lot of photos during the trip."
+  },
+  {
+    "lang": "en",
+    "stage": "L8",
+    "id": "en-L8-07",
+    "text": "The streets are full of people on weekends."
+  },
+  {
+    "lang": "en",
+    "stage": "L8",
+    "id": "en-L8-08",
+    "text": "He managed to finish the presentation in spite of the noise."
+  },
+  {
+    "lang": "en",
+    "stage": "L8",
+    "id": "en-L8-EX-01",
+    "text": "My grandmother taught me how to cook noodles."
+  },
+  {
+    "lang": "en",
+    "stage": "L8",
+    "id": "en-L8-EX-02",
+    "text": "The city has changed a lot in recent years."
+  },
+  {
+    "lang": "en",
+    "stage": "L8",
+    "id": "en-L8-EX-03",
+    "text": "It was raining, so we stayed at home."
+  },
+  {
+    "lang": "en",
+    "stage": "L9",
+    "id": "en-L9-01",
+    "text": "If I had known earlier, I would have made a different choice."
+  },
+  {
+    "lang": "en",
+    "stage": "L9",
+    "id": "en-L9-02",
+    "text": "He suggested that we try a different approach."
+  },
+  {
+    "lang": "en",
+    "stage": "L9",
+    "id": "en-L9-03",
+    "text": "We need to figure out what caused the sudden drop in sales."
+  },
+  {
+    "lang": "en",
+    "stage": "L9",
+    "id": "en-L9-04",
+    "text": "The key to solving this problem lies in better communication."
+  },
+  {
+    "lang": "en",
+    "stage": "L9",
+    "id": "en-L9-05",
+    "text": "Compared with last year, my speaking has improved a lot."
+  },
+  {
+    "lang": "en",
+    "stage": "L9",
+    "id": "en-L9-06",
+    "text": "It is worth taking some time to review the whole process."
+  },
+  {
+    "lang": "en",
+    "stage": "L9",
+    "id": "en-L9-07",
+    "text": "Although the plan sounds reasonable, we still need more evidence."
+  },
+  {
+    "lang": "en",
+    "stage": "L9",
+    "id": "en-L9-08",
+    "text": "They are expected to reach an agreement by the end of the month."
+  },
+  {
+    "lang": "en",
+    "stage": "L9",
+    "id": "en-L9-EX-01",
+    "text": "Let us divide the work and report next Monday."
+  },
+  {
+    "lang": "en",
+    "stage": "L9",
+    "id": "en-L9-EX-02",
+    "text": "I am afraid we do not have enough time."
+  },
+  {
+    "lang": "en",
+    "stage": "L9",
+    "id": "en-L9-EX-03",
+    "text": "Could we move the meeting to Thursday?"
+  },
+  {
+    "lang": "en",
+    "stage": "L10",
+    "id": "en-L10-01",
+    "text": "I would argue that technology has changed the way we communicate."
+  },
+  {
+    "lang": "en",
+    "stage": "L10",
+    "id": "en-L10-02",
+    "text": "There is a growing concern about data privacy among users."
+  },
+  {
+    "lang": "en",
+    "stage": "L10",
+    "id": "en-L10-03",
+    "text": "The more you practice, the more confident you become."
+  },
+  {
+    "lang": "en",
+    "stage": "L10",
+    "id": "en-L10-04",
+    "text": "Nothing is more valuable than a second chance."
+  },
+  {
+    "lang": "en",
+    "stage": "L10",
+    "id": "en-L10-05",
+    "text": "As far as I am concerned, the benefits outweigh the risks."
+  },
+  {
+    "lang": "en",
+    "stage": "L10",
+    "id": "en-L10-06",
+    "text": "The report highlights the importance of continuous learning."
+  },
+  {
+    "lang": "en",
+    "stage": "L10",
+    "id": "en-L10-07",
+    "text": "A good conversation requires listening as much as speaking."
+  },
+  {
+    "lang": "en",
+    "stage": "L10",
+    "id": "en-L10-08",
+    "text": "The company is trying to reduce its carbon footprint."
+  },
+  {
+    "lang": "en",
+    "stage": "L10",
+    "id": "en-L10-EX-01",
+    "text": "What matters most is not the speed but the direction."
+  },
+  {
+    "lang": "en",
+    "stage": "L10",
+    "id": "en-L10-EX-02",
+    "text": "If we work together, there is nothing we cannot handle."
+  },
+  {
+    "lang": "en",
+    "stage": "L10",
+    "id": "en-L10-EX-03",
+    "text": "Everything worth doing is worth doing well."
+  },
+  {
+    "lang": "zh",
+    "stage": "L1",
+    "id": "zh-L1-01",
+    "text": "你好，很高兴认识你。"
+  },
+  {
+    "lang": "zh",
+    "stage": "L1",
+    "id": "zh-L1-02",
+    "text": "请问您贵姓？"
+  },
+  {
+    "lang": "zh",
+    "stage": "L1",
+    "id": "zh-L1-03",
+    "text": "我叫王小雨。"
+  },
+  {
+    "lang": "zh",
+    "stage": "L1",
+    "id": "zh-L1-04",
+    "text": "我来自湖南。"
+  },
+  {
+    "lang": "zh",
+    "stage": "L1",
+    "id": "zh-L1-05",
+    "text": "我是计算机专业的学生。"
+  },
+  {
+    "lang": "zh",
+    "stage": "L1",
+    "id": "zh-L1-06",
+    "text": "请多关照。"
+  },
+  {
+    "lang": "zh",
+    "stage": "L1",
+    "id": "zh-L1-07",
+    "text": "今天天气很好。"
+  },
+  {
+    "lang": "zh",
+    "stage": "L1",
+    "id": "zh-L1-08",
+    "text": "很高兴和你聊天。"
+  },
+  {
+    "lang": "zh",
+    "stage": "L1",
+    "id": "zh-L1-EX-01",
+    "text": "早上好，你吃早饭了吗？"
+  },
+  {
+    "lang": "zh",
+    "stage": "L1",
+    "id": "zh-L1-EX-02",
+    "text": "这是我的名片。"
+  },
+  {
+    "lang": "zh",
+    "stage": "L1",
+    "id": "zh-L1-EX-03",
+    "text": "我们明天见。"
+  },
+  {
+    "lang": "zh",
+    "stage": "L2",
+    "id": "zh-L2-01",
+    "text": "请问现在几点？"
+  },
+  {
+    "lang": "zh",
+    "stage": "L2",
+    "id": "zh-L2-02",
+    "text": "我们下午三点开会。"
+  },
+  {
+    "lang": "zh",
+    "stage": "L2",
+    "id": "zh-L2-03",
+    "text": "我一般七点起床。"
+  },
+  {
+    "lang": "zh",
+    "stage": "L2",
+    "id": "zh-L2-04",
+    "text": "会议已经开始了。"
+  },
+  {
+    "lang": "zh",
+    "stage": "L2",
+    "id": "zh-L2-05",
+    "text": "火车八点半出发。"
+  },
+  {
+    "lang": "zh",
+    "stage": "L2",
+    "id": "zh-L2-06",
+    "text": "我等了二十分钟。"
+  },
+  {
+    "lang": "zh",
+    "stage": "L2",
+    "id": "zh-L2-07",
+    "text": "这个月是十二月。"
+  },
+  {
+    "lang": "zh",
+    "stage": "L2",
+    "id": "zh-L2-08",
+    "text": "他迟到了十分钟。"
+  },
+  {
+    "lang": "zh",
+    "stage": "L2",
+    "id": "zh-L2-EX-01",
+    "text": "商店十点开门。"
+  },
+  {
+    "lang": "zh",
+    "stage": "L2",
+    "id": "zh-L2-EX-02",
+    "text": "我们班有三十个人。"
+  },
+  {
+    "lang": "zh",
+    "stage": "L2",
+    "id": "zh-L2-EX-03",
+    "text": "明天上午九点集合。"
+  },
+  {
+    "lang": "zh",
+    "stage": "L3",
+    "id": "zh-L3-01",
+    "text": "这个多少钱？"
+  },
+  {
+    "lang": "zh",
+    "stage": "L3",
+    "id": "zh-L3-02",
+    "text": "请给我一杯热咖啡。"
+  },
+  {
+    "lang": "zh",
+    "stage": "L3",
+    "id": "zh-L3-03",
+    "text": "可以便宜一点吗？"
+  },
+  {
+    "lang": "zh",
+    "stage": "L3",
+    "id": "zh-L3-04",
+    "text": "我想订一张两人桌。"
+  },
+  {
+    "lang": "zh",
+    "stage": "L3",
+    "id": "zh-L3-05",
+    "text": "请给我看一下菜单。"
+  },
+  {
+    "lang": "zh",
+    "stage": "L3",
+    "id": "zh-L3-06",
+    "text": "这道菜有点辣。"
+  },
+  {
+    "lang": "zh",
+    "stage": "L3",
+    "id": "zh-L3-07",
+    "text": "这件衣服有大一号的吗？"
+  },
+  {
+    "lang": "zh",
+    "stage": "L3",
+    "id": "zh-L3-08",
+    "text": "可以刷卡吗？"
+  },
+  {
+    "lang": "zh",
+    "stage": "L3",
+    "id": "zh-L3-EX-01",
+    "text": "请帮我打包。"
+  },
+  {
+    "lang": "zh",
+    "stage": "L3",
+    "id": "zh-L3-EX-02",
+    "text": "这个价格有点贵。"
+  },
+  {
+    "lang": "zh",
+    "stage": "L3",
+    "id": "zh-L3-EX-03",
+    "text": "一共多少钱？"
+  },
+  {
+    "lang": "zh",
+    "stage": "L4",
+    "id": "zh-L4-01",
+    "text": "请问洗手间在什么地方？"
+  },
+  {
+    "lang": "zh",
+    "stage": "L4",
+    "id": "zh-L4-02",
+    "text": "地铁站离这里远吗？"
+  },
+  {
+    "lang": "zh",
+    "stage": "L4",
+    "id": "zh-L4-03",
+    "text": "一直往前走，第二个路口右转。"
+  },
+  {
+    "lang": "zh",
+    "stage": "L4",
+    "id": "zh-L4-04",
+    "text": "走路大概十分钟。"
+  },
+  {
+    "lang": "zh",
+    "stage": "L4",
+    "id": "zh-L4-05",
+    "text": "我坐五路公交车去。"
+  },
+  {
+    "lang": "zh",
+    "stage": "L4",
+    "id": "zh-L4-06",
+    "text": "这趟车到火车站吗？"
+  },
+  {
+    "lang": "zh",
+    "stage": "L4",
+    "id": "zh-L4-07",
+    "text": "我迷路了。"
+  },
+  {
+    "lang": "zh",
+    "stage": "L4",
+    "id": "zh-L4-08",
+    "text": "这里打车方便吗？"
+  },
+  {
+    "lang": "zh",
+    "stage": "L4",
+    "id": "zh-L4-EX-01",
+    "text": "请问最近的银行怎么走？"
+  },
+  {
+    "lang": "zh",
+    "stage": "L4",
+    "id": "zh-L4-EX-02",
+    "text": "车站在马路对面。"
+  },
+  {
+    "lang": "zh",
+    "stage": "L4",
+    "id": "zh-L4-EX-03",
+    "text": "下车以后往左走。"
+  },
+  {
+    "lang": "zh",
+    "stage": "L5",
+    "id": "zh-L5-01",
+    "text": "这道题有一点难。"
+  },
+  {
+    "lang": "zh",
+    "stage": "L5",
+    "id": "zh-L5-02",
+    "text": "我下午有个会议。"
+  },
+  {
+    "lang": "zh",
+    "stage": "L5",
+    "id": "zh-L5-03",
+    "text": "报告我明天交。"
+  },
+  {
+    "lang": "zh",
+    "stage": "L5",
+    "id": "zh-L5-04",
+    "text": "你能帮我看看这句话对吗？"
+  },
+  {
+    "lang": "zh",
+    "stage": "L5",
+    "id": "zh-L5-05",
+    "text": "这个项目因为下雨推迟了。"
+  },
+  {
+    "lang": "zh",
+    "stage": "L5",
+    "id": "zh-L5-06",
+    "text": "我在公司做设计工作。"
+  },
+  {
+    "lang": "zh",
+    "stage": "L5",
+    "id": "zh-L5-07",
+    "text": "下周一交作业。"
+  },
+  {
+    "lang": "zh",
+    "stage": "L5",
+    "id": "zh-L5-08",
+    "text": "我不太懂老师的意思。"
+  },
+  {
+    "lang": "zh",
+    "stage": "L5",
+    "id": "zh-L5-EX-01",
+    "text": "图书馆很安静，适合自习。"
+  },
+  {
+    "lang": "zh",
+    "stage": "L5",
+    "id": "zh-L5-EX-02",
+    "text": "这份文件请打印两份。"
+  },
+  {
+    "lang": "zh",
+    "stage": "L5",
+    "id": "zh-L5-EX-03",
+    "text": "我们组负责界面设计。"
+  },
+  {
+    "lang": "zh",
+    "stage": "L6",
+    "id": "zh-L6-01",
+    "text": "喂，你好，请问是李老师吗？"
+  },
+  {
+    "lang": "zh",
+    "stage": "L6",
+    "id": "zh-L6-02",
+    "text": "我想预约明天上午。"
+  },
+  {
+    "lang": "zh",
+    "stage": "L6",
+    "id": "zh-L6-03",
+    "text": "请稍等，我查一下。"
+  },
+  {
+    "lang": "zh",
+    "stage": "L6",
+    "id": "zh-L6-04",
+    "text": "不好意思，我打错了。"
+  },
+  {
+    "lang": "zh",
+    "stage": "L6",
+    "id": "zh-L6-05",
+    "text": "我十分钟后给你回电话。"
+  },
+  {
+    "lang": "zh",
+    "stage": "L6",
+    "id": "zh-L6-06",
+    "text": "今天下午已经约满了。"
+  },
+  {
+    "lang": "zh",
+    "stage": "L6",
+    "id": "zh-L6-07",
+    "text": "我想取消明天的预约。"
+  },
+  {
+    "lang": "zh",
+    "stage": "L6",
+    "id": "zh-L6-08",
+    "text": "你听得到我说话吗？"
+  },
+  {
+    "lang": "zh",
+    "stage": "L6",
+    "id": "zh-L6-EX-01",
+    "text": "请留个联系方式。"
+  },
+  {
+    "lang": "zh",
+    "stage": "L6",
+    "id": "zh-L6-EX-02",
+    "text": "麻烦转告他我打过电话。"
+  },
+  {
+    "lang": "zh",
+    "stage": "L6",
+    "id": "zh-L6-EX-03",
+    "text": "我们改到周五下午吧。"
+  },
+  {
+    "lang": "zh",
+    "stage": "L7",
+    "id": "zh-L7-01",
+    "text": "我觉得坚持练习是提高口语的关键。"
+  },
+  {
+    "lang": "zh",
+    "stage": "L7",
+    "id": "zh-L7-02",
+    "text": "我更喜欢早上学习。"
+  },
+  {
+    "lang": "zh",
+    "stage": "L7",
+    "id": "zh-L7-03",
+    "text": "这本书讲的是如何管理时间。"
+  },
+  {
+    "lang": "zh",
+    "stage": "L7",
+    "id": "zh-L7-04",
+    "text": "我不太同意他的看法。"
+  },
+  {
+    "lang": "zh",
+    "stage": "L7",
+    "id": "zh-L7-05",
+    "text": "与其担心结果，不如先把眼前的事做好。"
+  },
+  {
+    "lang": "zh",
+    "stage": "L7",
+    "id": "zh-L7-06",
+    "text": "这个方案听起来不错，但成本有点高。"
+  },
+  {
+    "lang": "zh",
+    "stage": "L7",
+    "id": "zh-L7-07",
+    "text": "我觉得读书比刷短视频有用。"
+  },
+  {
+    "lang": "zh",
+    "stage": "L7",
+    "id": "zh-L7-08",
+    "text": "每个人都有自己的节奏。"
+  },
+  {
+    "lang": "zh",
+    "stage": "L7",
+    "id": "zh-L7-EX-01",
+    "text": "这部电影值得看两遍。"
+  },
+  {
+    "lang": "zh",
+    "stage": "L7",
+    "id": "zh-L7-EX-02",
+    "text": "我更愿意周末待在家里。"
+  },
+  {
+    "lang": "zh",
+    "stage": "L7",
+    "id": "zh-L7-EX-03",
+    "text": "这个观点很有意思。"
+  },
+  {
+    "lang": "zh",
+    "stage": "L8",
+    "id": "zh-L8-01",
+    "text": "昨天我和朋友去看了电影。"
+  },
+  {
+    "lang": "zh",
+    "stage": "L8",
+    "id": "zh-L8-02",
+    "text": "周末我一般在家看书。"
+  },
+  {
+    "lang": "zh",
+    "stage": "L8",
+    "id": "zh-L8-03",
+    "text": "外面下雨了，记得带伞。"
+  },
+  {
+    "lang": "zh",
+    "stage": "L8",
+    "id": "zh-L8-04",
+    "text": "这座城市这几年变化很大。"
+  },
+  {
+    "lang": "zh",
+    "stage": "L8",
+    "id": "zh-L8-05",
+    "text": "我奶奶教我做面条。"
+  },
+  {
+    "lang": "zh",
+    "stage": "L8",
+    "id": "zh-L8-06",
+    "text": "旅行的时候我们拍了很多照片。"
+  },
+  {
+    "lang": "zh",
+    "stage": "L8",
+    "id": "zh-L8-07",
+    "text": "他一边工作一边准备考试。"
+  },
+  {
+    "lang": "zh",
+    "stage": "L8",
+    "id": "zh-L8-08",
+    "text": "那天下雪，路上很滑。"
+  },
+  {
+    "lang": "zh",
+    "stage": "L8",
+    "id": "zh-L8-EX-01",
+    "text": "小时候我常在这个院子里玩。"
+  },
+  {
+    "lang": "zh",
+    "stage": "L8",
+    "id": "zh-L8-EX-02",
+    "text": "我花了三个小时才写完。"
+  },
+  {
+    "lang": "zh",
+    "stage": "L8",
+    "id": "zh-L8-EX-03",
+    "text": "那家店的老板很热情。"
+  },
+  {
+    "lang": "zh",
+    "stage": "L9",
+    "id": "zh-L9-01",
+    "text": "我们应该先把问题弄清楚。"
+  },
+  {
+    "lang": "zh",
+    "stage": "L9",
+    "id": "zh-L9-02",
+    "text": "他建议我们换个方法试试。"
+  },
+  {
+    "lang": "zh",
+    "stage": "L9",
+    "id": "zh-L9-03",
+    "text": "如果没有你的提醒，我肯定会忘。"
+  },
+  {
+    "lang": "zh",
+    "stage": "L9",
+    "id": "zh-L9-04",
+    "text": "这件事交给我处理吧。"
+  },
+  {
+    "lang": "zh",
+    "stage": "L9",
+    "id": "zh-L9-05",
+    "text": "和去年相比，今年报名的人多了一倍。"
+  },
+  {
+    "lang": "zh",
+    "stage": "L9",
+    "id": "zh-L9-06",
+    "text": "无论结果如何，这段经历都有价值。"
+  },
+  {
+    "lang": "zh",
+    "stage": "L9",
+    "id": "zh-L9-07",
+    "text": "我们需要更多时间准备。"
+  },
+  {
+    "lang": "zh",
+    "stage": "L9",
+    "id": "zh-L9-08",
+    "text": "这个问题我们已经讨论很多次了。"
+  },
+  {
+    "lang": "zh",
+    "stage": "L9",
+    "id": "zh-L9-EX-01",
+    "text": "我建议先做一个小范围测试。"
+  },
+  {
+    "lang": "zh",
+    "stage": "L9",
+    "id": "zh-L9-EX-02",
+    "text": "时间不够的话，可以砍掉次要功能。"
+  },
+  {
+    "lang": "zh",
+    "stage": "L9",
+    "id": "zh-L9-EX-03",
+    "text": "大家分工，周五前汇总。"
+  },
+  {
+    "lang": "zh",
+    "stage": "L10",
+    "id": "zh-L10-01",
+    "text": "感谢各位在百忙之中参加今天的会议。"
+  },
+  {
+    "lang": "zh",
+    "stage": "L10",
+    "id": "zh-L10-02",
+    "text": "关于这个问题，我想补充两点。"
+  },
+  {
+    "lang": "zh",
+    "stage": "L10",
+    "id": "zh-L10-03",
+    "text": "综合各方面考虑，我们倾向于第二个方案。"
+  },
+  {
+    "lang": "zh",
+    "stage": "L10",
+    "id": "zh-L10-04",
+    "text": "这件事还需要进一步确认。"
+  },
+  {
+    "lang": "zh",
+    "stage": "L10",
+    "id": "zh-L10-05",
+    "text": "我们会尽快给出答复。"
+  },
+  {
+    "lang": "zh",
+    "stage": "L10",
+    "id": "zh-L10-06",
+    "text": "持续学习比一时的努力更重要。"
+  },
+  {
+    "lang": "zh",
+    "stage": "L10",
+    "id": "zh-L10-07",
+    "text": "沟通不畅往往是问题的根源。"
+  },
+  {
+    "lang": "zh",
+    "stage": "L10",
+    "id": "zh-L10-08",
+    "text": "希望大家提出宝贵的意见。"
+  },
+  {
+    "lang": "zh",
+    "stage": "L10",
+    "id": "zh-L10-EX-01",
+    "text": "以上是我的汇报，谢谢大家。"
+  },
+  {
+    "lang": "zh",
+    "stage": "L10",
+    "id": "zh-L10-EX-02",
+    "text": "如有疑问，欢迎随时联系我。"
+  },
+  {
+    "lang": "zh",
+    "stage": "L10",
+    "id": "zh-L10-EX-03",
+    "text": "我们将持续改进服务质量。"
+  },
+  {
+    "lang": "ja",
+    "stage": "L1",
+    "id": "ja-L1-01",
+    "text": "おはようございます。"
+  },
+  {
+    "lang": "ja",
+    "stage": "L1",
+    "id": "ja-L1-02",
+    "text": "こんにちは、はじめまして。"
+  },
+  {
+    "lang": "ja",
+    "stage": "L1",
+    "id": "ja-L1-03",
+    "text": "わたしは学生です。"
+  },
+  {
+    "lang": "ja",
+    "stage": "L1",
+    "id": "ja-L1-04",
+    "text": "お名前は何ですか。"
+  },
+  {
+    "lang": "ja",
+    "stage": "L1",
+    "id": "ja-L1-05",
+    "text": "中国から来ました。"
+  },
+  {
+    "lang": "ja",
+    "stage": "L1",
+    "id": "ja-L1-06",
+    "text": "日本語を勉強しています。"
+  },
+  {
+    "lang": "ja",
+    "stage": "L1",
+    "id": "ja-L1-07",
+    "text": "よろしくお願いします。"
+  },
+  {
+    "lang": "ja",
+    "stage": "L1",
+    "id": "ja-L1-08",
+    "text": "また明日会いましょう。"
+  },
+  {
+    "lang": "ja",
+    "stage": "L1",
+    "id": "ja-L1-EX-01",
+    "text": "はじめまして、田中と申します。"
+  },
+  {
+    "lang": "ja",
+    "stage": "L1",
+    "id": "ja-L1-EX-02",
+    "text": "お会いできてうれしいです。"
+  },
+  {
+    "lang": "ja",
+    "stage": "L1",
+    "id": "ja-L1-EX-03",
+    "text": "お元気ですか。"
+  },
+  {
+    "lang": "ja",
+    "stage": "L2",
+    "id": "ja-L2-01",
+    "text": "今何時ですか。"
+  },
+  {
+    "lang": "ja",
+    "stage": "L2",
+    "id": "ja-L2-02",
+    "text": "毎朝七時に起きます。"
+  },
+  {
+    "lang": "ja",
+    "stage": "L2",
+    "id": "ja-L2-03",
+    "text": "会議は三時から始まります。"
+  },
+  {
+    "lang": "ja",
+    "stage": "L2",
+    "id": "ja-L2-04",
+    "text": "電車は八時半に出ます。"
+  },
+  {
+    "lang": "ja",
+    "stage": "L2",
+    "id": "ja-L2-05",
+    "text": "二十分ぐらい待ちました。"
+  },
+  {
+    "lang": "ja",
+    "stage": "L2",
+    "id": "ja-L2-06",
+    "text": "今日は十二月八日です。"
+  },
+  {
+    "lang": "ja",
+    "stage": "L2",
+    "id": "ja-L2-07",
+    "text": "十分遅れました。"
+  },
+  {
+    "lang": "ja",
+    "stage": "L2",
+    "id": "ja-L2-08",
+    "text": "店は十時に開きます。"
+  },
+  {
+    "lang": "ja",
+    "stage": "L2",
+    "id": "ja-L2-EX-01",
+    "text": "授業は九時に始まります。"
+  },
+  {
+    "lang": "ja",
+    "stage": "L2",
+    "id": "ja-L2-EX-02",
+    "text": "三十分かかりました。"
+  },
+  {
+    "lang": "ja",
+    "stage": "L2",
+    "id": "ja-L2-EX-03",
+    "text": "明日の朝九時に集合です。"
+  },
+  {
+    "lang": "ja",
+    "stage": "L3",
+    "id": "ja-L3-01",
+    "text": "これはいくらですか。"
+  },
+  {
+    "lang": "ja",
+    "stage": "L3",
+    "id": "ja-L3-02",
+    "text": "水を一杯ください。"
+  },
+  {
+    "lang": "ja",
+    "stage": "L3",
+    "id": "ja-L3-03",
+    "text": "少し安くなりませんか。"
+  },
+  {
+    "lang": "ja",
+    "stage": "L3",
+    "id": "ja-L3-04",
+    "text": "二人で予約したいです。"
+  },
+  {
+    "lang": "ja",
+    "stage": "L3",
+    "id": "ja-L3-05",
+    "text": "メニューを見せてください。"
+  },
+  {
+    "lang": "ja",
+    "stage": "L3",
+    "id": "ja-L3-06",
+    "text": "この料理は辛いですか。"
+  },
+  {
+    "lang": "ja",
+    "stage": "L3",
+    "id": "ja-L3-07",
+    "text": "カードで払えますか。"
+  },
+  {
+    "lang": "ja",
+    "stage": "L3",
+    "id": "ja-L3-08",
+    "text": "これの大きいサイズはありますか。"
+  },
+  {
+    "lang": "ja",
+    "stage": "L3",
+    "id": "ja-L3-EX-01",
+    "text": "お会計をお願いします。"
+  },
+  {
+    "lang": "ja",
+    "stage": "L3",
+    "id": "ja-L3-EX-02",
+    "text": "持ち帰りでお願いします。"
+  },
+  {
+    "lang": "ja",
+    "stage": "L3",
+    "id": "ja-L3-EX-03",
+    "text": "とてもおいしいです。"
+  },
+  {
+    "lang": "ja",
+    "stage": "L4",
+    "id": "ja-L4-01",
+    "text": "駅はどこですか。"
+  },
+  {
+    "lang": "ja",
+    "stage": "L4",
+    "id": "ja-L4-02",
+    "text": "地下鉄の駅は遠いですか。"
+  },
+  {
+    "lang": "ja",
+    "stage": "L4",
+    "id": "ja-L4-03",
+    "text": "まっすぐ行ってください。"
+  },
+  {
+    "lang": "ja",
+    "stage": "L4",
+    "id": "ja-L4-04",
+    "text": "二つ目の信号を右に曲がってください。"
+  },
+  {
+    "lang": "ja",
+    "stage": "L4",
+    "id": "ja-L4-05",
+    "text": "歩いて十分ぐらいです。"
+  },
+  {
+    "lang": "ja",
+    "stage": "L4",
+    "id": "ja-L4-06",
+    "text": "五番のバスに乗ります。"
+  },
+  {
+    "lang": "ja",
+    "stage": "L4",
+    "id": "ja-L4-07",
+    "text": "道に迷いました。"
+  },
+  {
+    "lang": "ja",
+    "stage": "L4",
+    "id": "ja-L4-08",
+    "text": "ここでタクシーは拾えますか。"
+  },
+  {
+    "lang": "ja",
+    "stage": "L4",
+    "id": "ja-L4-EX-01",
+    "text": "すみません、銀行はどこですか。"
+  },
+  {
+    "lang": "ja",
+    "stage": "L4",
+    "id": "ja-L4-EX-02",
+    "text": "駅は道の向かい側です。"
+  },
+  {
+    "lang": "ja",
+    "stage": "L4",
+    "id": "ja-L4-EX-03",
+    "text": "このバスは空港に行きますか。"
+  },
+  {
+    "lang": "ja",
+    "stage": "L5",
+    "id": "ja-L5-01",
+    "text": "この問題は少し難しいです。"
+  },
+  {
+    "lang": "ja",
+    "stage": "L5",
+    "id": "ja-L5-02",
+    "text": "午後に会議があります。"
+  },
+  {
+    "lang": "ja",
+    "stage": "L5",
+    "id": "ja-L5-03",
+    "text": "レポートは明日提出します。"
+  },
+  {
+    "lang": "ja",
+    "stage": "L5",
+    "id": "ja-L5-04",
+    "text": "図書館で勉強します。"
+  },
+  {
+    "lang": "ja",
+    "stage": "L5",
+    "id": "ja-L5-05",
+    "text": "アルバイトをしています。"
+  },
+  {
+    "lang": "ja",
+    "stage": "L5",
+    "id": "ja-L5-06",
+    "text": "この文は正しいですか。"
+  },
+  {
+    "lang": "ja",
+    "stage": "L5",
+    "id": "ja-L5-07",
+    "text": "先生の話がよく分かりません。"
+  },
+  {
+    "lang": "ja",
+    "stage": "L5",
+    "id": "ja-L5-08",
+    "text": "来週までに終わらせます。"
+  },
+  {
+    "lang": "ja",
+    "stage": "L5",
+    "id": "ja-L5-EX-01",
+    "text": "資料を二部コピーしてください。"
+  },
+  {
+    "lang": "ja",
+    "stage": "L5",
+    "id": "ja-L5-EX-02",
+    "text": "今日は残業します。"
+  },
+  {
+    "lang": "ja",
+    "stage": "L5",
+    "id": "ja-L5-EX-03",
+    "text": "デザインの仕事をしています。"
+  },
+  {
+    "lang": "ja",
+    "stage": "L6",
+    "id": "ja-L6-01",
+    "text": "もしもし、田中ですが。"
+  },
+  {
+    "lang": "ja",
+    "stage": "L6",
+    "id": "ja-L6-02",
+    "text": "明日の午前を予約したいです。"
+  },
+  {
+    "lang": "ja",
+    "stage": "L6",
+    "id": "ja-L6-03",
+    "text": "少々お待ちください。"
+  },
+  {
+    "lang": "ja",
+    "stage": "L6",
+    "id": "ja-L6-04",
+    "text": "すみません、番号を間違えました。"
+  },
+  {
+    "lang": "ja",
+    "stage": "L6",
+    "id": "ja-L6-05",
+    "text": "十分後にかけ直します。"
+  },
+  {
+    "lang": "ja",
+    "stage": "L6",
+    "id": "ja-L6-06",
+    "text": "今日の午後は予約がいっぱいです。"
+  },
+  {
+    "lang": "ja",
+    "stage": "L6",
+    "id": "ja-L6-07",
+    "text": "予約をキャンセルしたいです。"
+  },
+  {
+    "lang": "ja",
+    "stage": "L6",
+    "id": "ja-L6-08",
+    "text": "よく聞こえますか。"
+  },
+  {
+    "lang": "ja",
+    "stage": "L6",
+    "id": "ja-L6-EX-01",
+    "text": "伝言をお願いできますか。"
+  },
+  {
+    "lang": "ja",
+    "stage": "L6",
+    "id": "ja-L6-EX-02",
+    "text": "金曜の午後に変更できますか。"
+  },
+  {
+    "lang": "ja",
+    "stage": "L6",
+    "id": "ja-L6-EX-03",
+    "text": "折り返しお電話します。"
+  },
+  {
+    "lang": "ja",
+    "stage": "L7",
+    "id": "ja-L7-01",
+    "text": "毎日少しずつ練習することが大切です。"
+  },
+  {
+    "lang": "ja",
+    "stage": "L7",
+    "id": "ja-L7-02",
+    "text": "コーヒーよりお茶のほうが好きです。"
+  },
+  {
+    "lang": "ja",
+    "stage": "L7",
+    "id": "ja-L7-03",
+    "text": "この本は時間の使い方について書かれています。"
+  },
+  {
+    "lang": "ja",
+    "stage": "L7",
+    "id": "ja-L7-04",
+    "text": "私はそうは思いません。"
+  },
+  {
+    "lang": "ja",
+    "stage": "L7",
+    "id": "ja-L7-05",
+    "text": "結果より過程が大事だと思います。"
+  },
+  {
+    "lang": "ja",
+    "stage": "L7",
+    "id": "ja-L7-06",
+    "text": "この案はいいですが、コストが高いです。"
+  },
+  {
+    "lang": "ja",
+    "stage": "L7",
+    "id": "ja-L7-07",
+    "text": "週末は家でゆっくり休みたいです。"
+  },
+  {
+    "lang": "ja",
+    "stage": "L7",
+    "id": "ja-L7-08",
+    "text": "人によって学び方は違います。"
+  },
+  {
+    "lang": "ja",
+    "stage": "L7",
+    "id": "ja-L7-EX-01",
+    "text": "この映画は二回見る価値があります。"
+  },
+  {
+    "lang": "ja",
+    "stage": "L7",
+    "id": "ja-L7-EX-02",
+    "text": "それは面白い考え方ですね。"
+  },
+  {
+    "lang": "ja",
+    "stage": "L7",
+    "id": "ja-L7-EX-03",
+    "text": "私は朝型です。"
+  },
+  {
+    "lang": "ja",
+    "stage": "L8",
+    "id": "ja-L8-01",
+    "text": "昨日は友達と映画を見に行きました。"
+  },
+  {
+    "lang": "ja",
+    "stage": "L8",
+    "id": "ja-L8-02",
+    "text": "旅行中にたくさん写真を撮りました。"
+  },
+  {
+    "lang": "ja",
+    "stage": "L8",
+    "id": "ja-L8-03",
+    "text": "祖母が麺の作り方を教えてくれました。"
+  },
+  {
+    "lang": "ja",
+    "stage": "L8",
+    "id": "ja-L8-04",
+    "text": "雨が降っているので、タクシーで行きます。"
+  },
+  {
+    "lang": "ja",
+    "stage": "L8",
+    "id": "ja-L8-05",
+    "text": "この街はここ数年で大きく変わりました。"
+  },
+  {
+    "lang": "ja",
+    "stage": "L8",
+    "id": "ja-L8-06",
+    "text": "子供のころよくこの公園で遊びました。"
+  },
+  {
+    "lang": "ja",
+    "stage": "L8",
+    "id": "ja-L8-07",
+    "text": "書き終えるのに三時間かかりました。"
+  },
+  {
+    "lang": "ja",
+    "stage": "L8",
+    "id": "ja-L8-08",
+    "text": "あの店の店主はとても親切です。"
+  },
+  {
+    "lang": "ja",
+    "stage": "L8",
+    "id": "ja-L8-EX-01",
+    "text": "週末は家で本を読みます。"
+  },
+  {
+    "lang": "ja",
+    "stage": "L8",
+    "id": "ja-L8-EX-02",
+    "text": "その日は雪で道が滑りました。"
+  },
+  {
+    "lang": "ja",
+    "stage": "L8",
+    "id": "ja-L8-EX-03",
+    "text": "私はこの町で生まれました。"
+  },
+  {
+    "lang": "ja",
+    "stage": "L9",
+    "id": "ja-L9-01",
+    "text": "この言葉の意味を教えてください。"
+  },
+  {
+    "lang": "ja",
+    "stage": "L9",
+    "id": "ja-L9-02",
+    "text": "もう少しゆっくり話してください。"
+  },
+  {
+    "lang": "ja",
+    "stage": "L9",
+    "id": "ja-L9-03",
+    "text": "写真を撮ってもいいですか。"
+  },
+  {
+    "lang": "ja",
+    "stage": "L9",
+    "id": "ja-L9-04",
+    "text": "手伝ってもらえますか。"
+  },
+  {
+    "lang": "ja",
+    "stage": "L9",
+    "id": "ja-L9-05",
+    "text": "別の方法を試してみましょう。"
+  },
+  {
+    "lang": "ja",
+    "stage": "L9",
+    "id": "ja-L9-06",
+    "text": "まず問題をはっきりさせましょう。"
+  },
+  {
+    "lang": "ja",
+    "stage": "L9",
+    "id": "ja-L9-07",
+    "text": "もっと時間が必要だと思います。"
+  },
+  {
+    "lang": "ja",
+    "stage": "L9",
+    "id": "ja-L9-08",
+    "text": "この件は私に任せてください。"
+  },
+  {
+    "lang": "ja",
+    "stage": "L9",
+    "id": "ja-L9-EX-01",
+    "text": "もう一度説明していただけますか。"
+  },
+  {
+    "lang": "ja",
+    "stage": "L9",
+    "id": "ja-L9-EX-02",
+    "text": "先に小さく試してみませんか。"
+  },
+  {
+    "lang": "ja",
+    "stage": "L9",
+    "id": "ja-L9-EX-03",
+    "text": "何かあればいつでも連絡してください。"
+  },
+  {
+    "lang": "ja",
+    "stage": "L10",
+    "id": "ja-L10-01",
+    "text": "ご多忙の中、ご参加いただきありがとうございます。"
+  },
+  {
+    "lang": "ja",
+    "stage": "L10",
+    "id": "ja-L10-02",
+    "text": "この問題について二点補足したいと思います。"
+  },
+  {
+    "lang": "ja",
+    "stage": "L10",
+    "id": "ja-L10-03",
+    "text": "総合的に考えて、二番目の案を支持します。"
+  },
+  {
+    "lang": "ja",
+    "stage": "L10",
+    "id": "ja-L10-04",
+    "text": "この件はさらに確認が必要です。"
+  },
+  {
+    "lang": "ja",
+    "stage": "L10",
+    "id": "ja-L10-05",
+    "text": "できるだけ早くお返事します。"
+  },
+  {
+    "lang": "ja",
+    "stage": "L10",
+    "id": "ja-L10-06",
+    "text": "学び続けることが何より大切です。"
+  },
+  {
+    "lang": "ja",
+    "stage": "L10",
+    "id": "ja-L10-07",
+    "text": "意思疎通の不足が問題の原因になりがちです。"
+  },
+  {
+    "lang": "ja",
+    "stage": "L10",
+    "id": "ja-L10-08",
+    "text": "ぜひご意見をお聞かせください。"
+  },
+  {
+    "lang": "ja",
+    "stage": "L10",
+    "id": "ja-L10-EX-01",
+    "text": "以上が私の報告です。"
+  },
+  {
+    "lang": "ja",
+    "stage": "L10",
+    "id": "ja-L10-EX-02",
+    "text": "ご不明な点があればお知らせください。"
+  },
+  {
+    "lang": "ja",
+    "stage": "L10",
+    "id": "ja-L10-EX-03",
+    "text": "サービスの質を継続的に改善してまいります。"
+  }
+]

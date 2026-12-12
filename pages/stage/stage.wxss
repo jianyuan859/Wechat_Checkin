@@ -1,0 +1,24 @@
+/* pages/stage/stage.wxss */
+.head { display: flex; flex-direction: column; }
+
+.native { display: flex; flex-direction: column; align-items: flex-end; gap: 4rpx; }
+.native-name { font-size: 26rpx; font-weight: 600; color: #4F46E5; }
+
+.stage-card { display: flex; flex-direction: column; gap: 18rpx; }
+.stage-card.locked { opacity: .62; }
+.stage-name { font-size: 32rpx; font-weight: 700; }
+.lock { font-size: 34rpx; }
+
+.meta { }
+
+.stat { display: flex; flex-direction: column; gap: 10rpx; }
+
+.actions { display: flex; gap: 20rpx; }
+.actions .btn { flex: 1; }
+
+.tip {
+  padding: 8rpx 48rpx 32rpx;
+  font-size: 23rpx;
+  color: #94A3B8;
+  line-height: 1.7;
+}

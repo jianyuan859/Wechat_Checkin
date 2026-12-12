@@ -1,0 +1,34 @@
+/* pages/history/history.wxss */
+.head { display: flex; flex-direction: column; gap: 20rpx; }
+
+.tabs { white-space: nowrap; }
+.tab {
+  display: inline-block;
+  padding: 10rpx 26rpx;
+  margin-right: 16rpx;
+  border-radius: 999rpx;
+  background: #F1F5F9;
+  color: #475569;
+  font-size: 26rpx;
+}
+.tab.on { background: #4F46E5; color: #FFFFFF; font-weight: 600; }
+
+.item { display: flex; flex-direction: column; gap: 14rpx; }
+.score { font-size: 34rpx; font-weight: 700; color: #4F46E5; }
+.text { flex: 1; font-size: 28rpx; color: #334155; line-height: 1.55; }
+.detail-row { display: flex; gap: 20rpx; flex-wrap: wrap; }
+
+.text-row { display: flex; align-items: center; gap: 16rpx; }
+.play-btn {
+  flex: none;
+  width: 64rpx;
+  height: 64rpx;
+  border-radius: 50%;
+  background: #EEF2FF;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+.play-btn.on { background: #4F46E5; }
+.play-icon { font-size: 24rpx; color: #4F46E5; line-height: 1; }
+.play-btn.on .play-icon { color: #FFFFFF; }

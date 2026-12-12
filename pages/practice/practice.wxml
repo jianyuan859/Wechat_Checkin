@@ -1,0 +1,135 @@
+<!-- pages/practice/practice.wxml —— 日常练习：听示范 → 录音 → 评分 → 下一句 -->
+<view class="page">
+
+  <!-- 顶部信息条：当前阶段 + 洗牌池进度 + 今日已练 / 连续天数 -->
+  <view class="card top">
+    <view class="row">
+      <!-- pill：圆角胶囊标签；accent 来自主题色，1A 后缀做 10% 透明底 -->
+      <text class="pill" style="background: {{accent}}1A; color: {{accent}}">{{stageName}}</text>
+      <text class="tiny">{{poolText}}</text>
+    </view>
+    <view class="row">
+      <text class="tiny">今日已练 {{todayCount}} 句</text>
+      <text class="tiny">连续打卡 {{streak}} 天</text>
+    </view>
+  </view>
+
+  <!-- 题干卡：外语句子 + 母语译文 -->
+  <view class="card">
+    <view class="row">
+      <text class="sentence">{{text}}</text>
+    </view>
+    <!-- 练母语本身时 translation 为空字符串，这一行不渲染 -->
+    <text wx:if="{{translation}}" class="trans">{{translation}}</text>
+  </view>
+
+  <!-- 示范音卡：正常速 + 慢速两档 -->
+  <view class="card demo-card">
+    <view class="row">
+      <text class="tiny">跟读评分：念够完整度才能往 {{nextLine}} 分以上走</text>
+      <text class="pill gray">本地评分</text>
+    </view>
+    <view class="demo-row">
+      <!-- 两个按钮分别绑 playDemo / playSlow，慢速是把 playbackRate 调到 0.75 -->
+      <button class="btn ghost" bindtap="playDemo">▶ 听示范</button>
+      <button class="btn plain" bindtap="playSlow">🐢 慢速</button>
+    </view>
+    <text class="tiny">先听一两遍找语感，再跟读录音</text>
+  </view>
+
+  <!-- 录音卡：点击麦克风开始/结束录音 -->
+  <view class="card record-card">
+    <!-- 录音中追加 on 类名，麦克风变红并显示方块图标 -->
+    <view class="mic {{recording ? 'on' : ''}}" bindtap="toggleRecord">
+      <text class="mic-icon">{{recording ? '■' : '●'}}</text>
+    </view>
+    <!-- 提示文案三态：录音中 / 评分中 / 待录音 -->
+    <text class="muted rec-hint">
+      {{recording ? '正在录音，再点一下结束' : (scoring ? '评分中…' : '点麦克风开始跟读')}}
+    </text>
+    <!-- 录音失败（没授权、没麦克风）时才显示错误信息 -->
+    <text wx:if="{{errorMsg}}" class="err">{{errorMsg}}</text>
+  </view>
+
+  <!-- ================= 评分结果区（hasResult 为真才渲染） ================= -->
+  <view wx:if="{{hasResult}}" class="card">
+    <!-- 总分 + 等级标签 -->
+    <view class="row">
+      <view class="col gap8">
+        <text class="tiny">本次得分</text>
+        <view class="score-row">
+          <!-- level.color 是分档配色（优秀/良好/待加强） -->
+          <text class="score" style="color: {{level.color}}">{{score.total}}</text>
+          <text class="tiny">/ 100</text>
+        </view>
+      </view>
+      <text class="pill" style="background: {{level.color}}1A; color: {{level.color}}">{{level.text}}</text>
+    </view>
+
+    <!-- 三项细分指标：准确度 / 流利度 / 完整度，各配一条进度条 -->
+    <view class="metrics">
+      <view class="metric">
+        <view class="row">
+          <text class="tiny">准确度</text>
+          <text class="metric-num">{{score.accuracy}}</text>
+        </view>
+        <view class="bar"><view class="bar-inner" style="width: {{score.accuracy}}%"></view></view>
+      </view>
+      <view class="metric">
+        <view class="row">
+          <text class="tiny">流利度</text>
+          <text class="metric-num">{{score.fluency}}</text>
+        </view>
+        <view class="bar"><view class="bar-inner" style="width: {{score.fluency}}%"></view></view>
+      </view>
+      <view class="metric">
+        <view class="row">
+          <text class="tiny">完整度</text>
+          <text class="metric-num">{{score.integrity}}</text>
+        </view>
+        <view class="bar"><view class="bar-inner" style="width: {{score.integrity}}%"></view></view>
+      </view>
+    </view>
+
+    <!-- 完整度单独放大展示：它是能否过 60 分的硬门槛 -->
+    <view class="coverage">
+      <!-- 三元表达式拼出「念完了 / 不到 90%」的评价 -->
+      <text class="tiny">完整度 {{coverage}}%{{coverage >= 90 ? '（念完了，可以往高分走）' : '（不到 90%，总分上不了 60）'}}</text>
+      <!-- 宽度兜底：coverage 可能超过 100，用三元压回 100 -->
+      <view class="bar"><view class="bar-inner" style="width: {{coverage > 100 ? 100 : coverage}}%"></view></view>
+    </view>
+
+    <!-- 评分提示（哼声、静音、波形不可解析等） -->
+    <view wx:if="{{warnText}}" class="hint-warn">
+      <text>{{warnText}}</text>
+    </view>
+
+    <!-- 没到过句门槛时，提示原因和可选操作 -->
+    <view wx:if="{{!passThis}}" class="gate-hint">
+      <text class="tiny">这句 {{score.total}} 分，到 {{nextLine}} 分才能进入下一句。可以重录，也可以先换一句。</text>
+    </view>
+
+    <text class="tiny note">完整度是硬门槛：念到示范的 90% 以上才可能超过 60 分；念得太快、只念半句、哼几声都会被压在 60 以下。</text>
+
+    <!-- 回放自己刚才这条录音 -->
+    <button class="btn ghost block play-mine" bindtap="playMine">▶ 播放我这次的录音</button>
+
+    <!-- 上一句 / 下一句：disabled 由 canPrev、passThis 控制 -->
+    <view class="actions">
+      <button class="btn plain" bindtap="prev" disabled="{{!canPrev}}">‹ 上一句</button>
+      <button class="btn primary" bindtap="next" disabled="{{!passThis}}">下一句 ›</button>
+    </view>
+    <!-- 没达标时的出口：换一道题继续练，跳题不计入通过 -->
+    <button wx:if="{{!passThis}}" class="btn ghost block skip-btn" bindtap="skip">换一句，先练别的</button>
+  </view>
+
+  <!-- ================= 还没录音时（wx:else 与上面的 wx:if 成对） ================= -->
+  <view wx:else class="card actions-only">
+    <view class="actions">
+      <button class="btn plain" bindtap="prev" disabled="{{!canPrev}}">‹ 上一句</button>
+      <button class="btn ghost" bindtap="skip">换一句 ›</button>
+    </view>
+    <text class="tiny gate-tip">录一遍拿到 {{nextLine}} 分以上，就能进入下一句</text>
+  </view>
+
+</view>

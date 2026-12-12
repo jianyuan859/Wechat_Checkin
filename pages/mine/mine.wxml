@@ -1,0 +1,106 @@
+<!-- pages/mine/mine.wxml —— 我的：统计、母语切换、各语种进度、最近练习 -->
+<view class="page">
+
+  <!-- 个人卡：连续天数 + 四项统计 -->
+  <view class="card profile">
+    <view class="row">
+      <view class="col gap8">
+        <text class="title">我的</text>
+        <text class="muted">连续打卡 {{streak}} 天{{checkedToday ? ' · 今日已练' : ' · 今天还没练'}}</text>
+      </view>
+      <!-- 头像位：现在是 emoji，换图片时把 text 换成 image 即可 -->
+      <view class="avatar">🎤</view>
+    </view>
+
+    <!-- 四宫格统计：累计练习 / 平均分 / 通过阶段 / 今日练习 -->
+    <view class="stats">
+      <view class="stat">
+        <text class="stat-num">{{totalCount}}</text>
+        <text class="tiny">累计练习</text>
+      </view>
+      <view class="stat">
+        <text class="stat-num">{{avg}}</text>
+        <text class="tiny">平均分</text>
+      </view>
+      <view class="stat">
+        <text class="stat-num">{{passedStages}}/{{totalStages}}</text>
+        <text class="tiny">通过阶段</text>
+      </view>
+      <view class="stat">
+        <text class="stat-num">{{todayCount}}</text>
+        <text class="tiny">今日练习</text>
+      </view>
+    </view>
+  </view>
+
+  <!-- 设置项：整条点击可切换母语（弹出与首页同一个浮层组件逻辑） -->
+  <view class="card setting" bindtap="changeNative">
+    <view class="col gap8">
+      <text class="subtitle">母语</text>
+      <text class="tiny">决定练习时显示的译文语言</text>
+    </view>
+    <view class="row gap8">
+      <text class="native-name">{{nativeName}}</text>
+      <text class="tiny">切换 ›</text>
+    </view>
+  </view>
+
+  <view class="section-head">
+    <text class="subtitle">学习进度</text>
+    <text class="tiny">点开继续练</text>
+  </view>
+
+  <!-- 每个语种一张卡：外层循环 langs，内层循环该语种的 stages -->
+  <view wx:for="{{langs}}" wx:key="code" class="card lang" data-code="{{item.code}}" bindtap="openLang">
+    <view class="row">
+      <text class="lang-name">{{item.name}}</text>
+      <text class="tiny">›</text>
+    </view>
+    <view class="stage-row">
+      <!-- wx:for-item="st"：把内层循环变量改名，避免和外交的 item 冲突 -->
+      <!-- 三个类名互斥：done 已通过 / open 可练 / lock 未解锁 -->
+      <view wx:for="{{item.stages}}" wx:for-item="st" wx:key="id" class="stage-chip {{st.passed ? 'done' : (st.unlocked ? 'open' : 'lock')}}">
+        <text class="chip-name">{{st.name}}</text>
+        <!-- 副标题三态：最高分 / 平均分或未开始 / 未解锁；模板里支持字符串拼接 -->
+        <text class="chip-sub">{{st.passed ? '最高 ' + st.best : (st.unlocked ? (st.count ? '平均 ' + st.avg : '未开始') : '未解锁')}}</text>
+      </view>
+    </view>
+  </view>
+
+  <view class="section-head">
+    <text class="subtitle">最近练习</text>
+    <!-- 点这一行跳「全部记录」页 -->
+    <text class="tiny" bindtap="openHistory">全部记录 ›</text>
+  </view>
+
+  <!-- 空态：没有记录时给一个去练习的入口 -->
+  <view wx:if="{{records.length === 0}}" class="card">
+    <text class="muted">还没有练习记录，去首页挑个语种开始吧。</text>
+    <button class="btn primary block go" bindtap="goPractice">去练习</button>
+  </view>
+
+  <!-- 最近练习列表（JS 只下发最近若干条） -->
+  <view wx:for="{{records}}" wx:key="id" class="card rec">
+    <view class="row">
+      <view class="row gap8">
+        <!-- 分数胶囊：≥80 绿色，否则琥珀色 -->
+        <text class="pill" style="background: {{item.total >= 80 ? '#DCFCE7' : '#FEF3C7'}}; color: {{item.total >= 80 ? '#16A34A' : '#B45309'}}">{{item.total}}</text>
+        <text class="tiny">{{item.langName}} · {{item.stageName}}</text>
+      </view>
+      <text class="tiny">{{item.timeText}}</text>
+    </view>
+    <view class="rec-body">
+      <text class="rec-text">{{item.text}}</text>
+      <!-- 只有录音文件还在（未过清理）才显示播放键 -->
+      <!-- catchtap：阻止冒泡，点播放不会触发外层卡片的点击 -->
+      <view wx:if="{{item.hasAudio}}"
+            class="play-btn {{playingId === item.id ? 'on' : ''}}"
+            data-id="{{item.id}}"
+            catchtap="playRecord">
+        <!-- 正在播这条时显示方块，否则显示三角 -->
+        <text class="play-icon">{{playingId === item.id ? '■' : '▶'}}</text>
+      </view>
+    </view>
+  </view>
+
+</view>

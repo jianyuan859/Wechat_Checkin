@@ -1,0 +1,143 @@
+<!-- pages/exam/exam.wxml —— 阶段考试：考前说明 → 逐句考试 → 结算 -->
+<!-- view：页面根容器 -->
+<view class="page">
+
+  <!-- ==================== 阶段一：考前说明（phase === 'intro'） ==================== -->
+  <!-- block：逻辑包裹标签，本身不渲染成节点，只用来整体控制显隐 -->
+  <block wx:if="{{phase === 'intro'}}">
+    <view class="card head">
+      <view class="row">
+        <text class="title">{{stageName}} 考试</text>
+        <text class="pill">通过线 {{passLine}}</text>
+      </view>
+      <!-- length 是模板里直接读数组长度，不需要 JS 先算好 -->
+      <text class="muted">共 {{questions.length}} 句，逐句跟读，全部录完后统一算平均分。</text>
+      <text class="tiny">评分方式：本地评分（念到示范 90% 以上才可能超过 60 分）</text>
+
+      <!-- 三项事实卡：句数 / 历史最高 / 今日剩余次数 -->
+      <view class="facts">
+        <view class="fact">
+          <text class="fact-num">{{questions.length}}</text>
+          <text class="tiny">考试句数</text>
+        </view>
+        <view class="fact">
+          <text class="fact-num">{{best}}</text>
+          <text class="tiny">历史最高</text>
+        </view>
+        <view class="fact">
+          <text class="fact-num">{{remain}}/{{limit}}</text>
+          <text class="tiny">今日剩余次数</text>
+        </view>
+      </view>
+
+      <!-- 考试规则四条 -->
+      <view class="rule">
+        <text class="rule-item">· 考试题库和练习句不混用</text>
+        <text class="rule-item">· 开始后不能听示范音频，只能录音</text>
+        <text class="rule-item">· 每句录完自动评分，全部完成才出总分</text>
+        <text class="rule-item">· 没通过就留在本阶段，练熟再考</text>
+      </view>
+    </view>
+
+    <!-- 考前试听区：开考后这一块整体不渲染 -->
+    <view class="card">
+      <text class="subtitle">考前可试听一遍</text>
+      <text class="tiny">正式开考后试听入口会关闭</text>
+
+      <view class="q-list">
+        <!-- 逐条列出考试句；wx:key 用句子 id -->
+        <view wx:for="{{questions}}" wx:key="id" class="q-item">
+          <view class="col gap8">
+            <text class="q-text">{{item.text}}</text>
+            <!-- 有译文才显示译文行 -->
+            <text wx:if="{{item.translation}}" class="tiny">{{item.translation}}</text>
+          </view>
+          <!-- ▶ 试听按钮：data-index 把数组下标传给 listen，用于定位是哪一句 -->
+          <text class="play" data-index="{{index}}" bindtap="listen">▶</text>
+        </view>
+      </view>
+    </view>
+
+    <view class="card">
+      <!-- 开始考试：点击后扣掉一次当日考试机会 -->
+      <button class="btn primary block" bindtap="startExam">开始考试（消耗 1 次机会）</button>
+    </view>
+  </block>
+
+  <!-- ==================== 阶段二：考试中（phase === 'running'） ==================== -->
+  <block wx:if="{{phase === 'running'}}">
+    <view class="card top">
+      <view class="row">
+        <text class="pill" style="background: {{accent}}1A; color: {{accent}}">{{stageName}}</text>
+        <!-- idx + 1：数组下标从 0 开始，显示时补 1 -->
+        <text class="tiny">第 {{idx + 1}} / {{questions.length}} 句</text>
+      </view>
+      <!-- 进度条：已答句数 / 总句数 -->
+      <view class="bar">
+        <view class="bar-inner" style="width: {{idx / questions.length * 100}}%; background: {{accent}}"></view>
+      </view>
+      <text class="tiny">考试中不能听示范音频</text>
+    </view>
+
+    <!-- 当前句卡：questions[idx] 在模板里直接用下标取值 -->
+    <view class="card">
+      <text class="sentence">{{questions[idx].text}}</text>
+      <text wx:if="{{questions[idx].translation}}" class="trans">{{questions[idx].translation}}</text>
+    </view>
+
+    <!-- 录音卡：与练习页同一套麦克风交互 -->
+    <view class="card record-card">
+      <view class="mic {{recording ? 'on' : ''}}" bindtap="toggleRecord">
+        <text class="mic-icon">{{recording ? '■' : '●'}}</text>
+      </view>
+      <text class="muted rec-hint">
+        {{recording ? '正在录音，再点一下结束' : (scoring ? '评分中…' : '点一下开始，读完再点结束')}}
+      </text>
+      <text wx:if="{{errorMsg}}" class="err">{{errorMsg}}</text>
+    </view>
+
+    <view class="card">
+      <!-- results.length 就是已完成句数；非 0 时追加一句说明 -->
+      <text class="tiny">已完成 {{results.length}} 句{{results.length ? '，分数将在结束后统一公布' : ''}}</text>
+    </view>
+  </block>
+
+  <!-- ==================== 阶段三：结算（phase === 'done'） ==================== -->
+  <block wx:if="{{phase === 'done'}}">
+    <view class="card result">
+      <!-- 通过与否决定 ok / fail 两套配色 -->
+      <text class="result-tag {{passed ? 'ok' : 'fail'}}">{{passed ? '考试通过' : '未通过'}}</text>
+      <text class="big-score">{{total}}</text>
+      <text class="muted">平均分 · 通过线 {{passLine}} · 历史最高 {{best}}</text>
+      <!-- 只有通过且确实解锁了新阶段时才提示 -->
+      <text wx:if="{{passed && unlockedName}}" class="muted">已解锁 {{unlockedName}}</text>
+      <text wx:if="{{!passed}}" class="muted">留在本阶段，练熟再来</text>
+    </view>
+
+    <!-- 逐句得分明细 -->
+    <view class="card">
+      <text class="subtitle">逐句得分</text>
+      <view class="detail-list">
+        <view wx:for="{{results}}" wx:key="id" class="detail">
+          <view class="col gap8">
+            <text class="q-text">{{item.text}}</text>
+            <!-- 四种异常标记各自独立判断，可能出现多个 -->
+            <text wx:if="{{item.noVoice}}" class="tiny warn-text">没检测到朗读</text>
+            <text wx:if="{{item.noSpeech}}" class="tiny warn-text">不像在读整句</text>
+            <text wx:if="{{item.noAnalysis}}" class="tiny warn-text">无法解析录音，仅按语速估算</text>
+            <!-- 完整度不足时把具体百分比带进提示 -->
+            <text wx:if="{{item.incomplete}}" class="tiny warn-text">完整度只有 {{item.coverage}}%，没念完</text>
+            <view class="bar"><view class="bar-inner" style="width: {{item.total}}%"></view></view>
+          </view>
+          <text class="detail-score">{{item.total}}</text>
+        </view>
+      </view>
+    </view>
+
+    <view class="card actions">
+      <button class="btn plain" bindtap="backToStage">返回阶段列表</button>
+      <button class="btn primary" bindtap="retry">再考一次</button>
+    </view>
+  </block>
+
+</view>

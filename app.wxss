@@ -1,0 +1,78 @@
+/* app.wxss —— 全局样式
+   rpx：750rpx = 屏幕宽度，天然自适应各种手机 */
+page {
+  background: #F5F6FA;
+  color: #0F172A;
+  font-family: -apple-system, "PingFang SC", "Microsoft YaHei", sans-serif;
+  font-size: 28rpx;
+}
+
+.page { padding: 8rpx 0 40rpx; }
+
+.card {
+  background: #FFFFFF;
+  border-radius: 24rpx;
+  padding: 32rpx;
+  margin: 24rpx;
+  box-shadow: 0 8rpx 24rpx rgba(15, 23, 42, .06);
+}
+
+.title { font-size: 36rpx; font-weight: 700; }
+.subtitle { font-size: 30rpx; font-weight: 600; }
+.muted { font-size: 26rpx; color: #64748B; }
+.tiny { font-size: 23rpx; color: #94A3B8; }
+
+.row { display: flex; align-items: center; justify-content: space-between; }
+.col { display: flex; flex-direction: column; }
+.gap8 { gap: 8rpx; }
+.gap12 { gap: 12rpx; }
+.gap16 { gap: 16rpx; }
+
+/* 按钮 */
+button::after { border: none; }
+.btn {
+  border-radius: 18rpx;
+  font-size: 29rpx;
+  line-height: 2.7;
+  margin: 0;
+  padding: 0 24rpx;
+  background: #EEF2FF;
+  color: #4F46E5;
+  font-weight: 600;
+}
+.btn.primary { background: #4F46E5; color: #FFFFFF; }
+.btn.danger { background: #DC2626; color: #FFFFFF; }
+.btn.ghost { background: #EEF2FF; color: #4F46E5; }
+.btn.plain { background: #F1F5F9; color: #475569; }
+.btn.small { font-size: 25rpx; border-radius: 14rpx; line-height: 2.3; padding: 0 20rpx; }
+.btn.block { width: 100%; }
+.btn[disabled] { opacity: .55; color: #64748B; background: #E2E8F0; }
+
+/* 胶囊标签 */
+.pill {
+  display: inline-block;
+  font-size: 22rpx;
+  padding: 4rpx 16rpx;
+  border-radius: 999rpx;
+  background: #EEF2FF;
+  color: #4F46E5;
+}
+.pill.gray { background: #F1F5F9; color: #94A3B8; }
+.pill.green { background: #DCFCE7; color: #16A34A; }
+.pill.amber { background: #FEF3C7; color: #B45309; }
+
+/* 进度条 */
+.bar {
+  height: 12rpx;
+  background: #EEF2FF;
+  border-radius: 999rpx;
+  overflow: hidden;
+}
+.bar-inner {
+  height: 100%;
+  background: #4F46E5;
+  border-radius: 999rpx;
+  transition: width .3s ease;
+}
+
+.divider { height: 1rpx; background: #EEF2F7; margin: 24rpx 0; }

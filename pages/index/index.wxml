@@ -1,0 +1,113 @@
+<!-- pages/index/index.wxml —— 首页：母语选择 + 语种入口 -->
+<!-- view：万能容器（相当于 div），页面最外层包裹，挂着全局页边距样式 .page -->
+<view class="page">
+
+  <!-- 顶部英雄卡：标题 + 连续天数 + 母语入口 -->
+  <view class="card hero">
+    <!-- row：横向弹性布局容器 -->
+    <view class="row">
+      <!-- col：纵向布局容器，gap8 表示子项间距 8rpx -->
+      <view class="col gap8">
+        <!-- text：文本节点，只有 text 能被长按选中复制，行内元素 -->
+        <text class="title">今天练点什么</text>
+        <!-- {{ }}：数据插值；三元表达式根据 checkedToday 拼接后缀 -->
+        <text class="muted">连续打卡 {{streak}} 天{{checkedToday ? ' · 今日已练' : ''}}</text>
+      </view>
+      <!-- bindtap：绑定点击事件（冒泡），goMine 跳「我的」页 -->
+      <view class="streak" bindtap="goMine">
+        <text class="streak-num">{{streak}}</text>
+        <text class="tiny">天</text>
+      </view>
+    </view>
+
+    <!-- 母语入口：点击后弹出底部选择浮层 -->
+    <view class="native" bindtap="openNative">
+      <text class="tiny">母语</text>
+      <view class="row gap8">
+        <!-- || 是模板表达式里的逻辑或，用于空值兜底 -->
+        <text class="native-name">{{nativeName || '未选择'}}</text>
+        <text class="tiny">切换 ›</text>
+      </view>
+    </view>
+  </view>
+
+  <!-- 区块小标题：说明 + 灰字提示 -->
+  <view class="section-head">
+    <text class="subtitle">选择练习语种</text>
+    <text class="tiny">每个语种进度独立</text>
+  </view>
+
+  <!-- wx:for：列表渲染，list 是 JS 里 setData 下发的语种数组 -->
+  <!-- wx:key="code"：给每一项一个唯一 key，列表更新时才不会错位 -->
+  <!-- data-code：把值写进 dataset，JS 里用 e.currentTarget.dataset.code 取 -->
+  <view
+    wx:for="{{list}}"
+    wx:key="code"
+    class="card lang-card"
+    data-code="{{item.code}}"
+    bindtap="openLang"
+  >
+    <view class="row">
+      <!-- 语言卡左侧：方形旗标 + 名称 + 描述 -->
+      <view class="lang-left">
+        <!-- style 里的行内样式支持插值：accent 加 1A 后缀形成 10% 透明度的底色 -->
+        <view class="flag" style="background: {{item.accent}}1A; color: {{item.accent}}">
+          <text>{{item.flag}}</text>
+        </view>
+        <view class="col gap8">
+          <view class="row gap8">
+            <text class="lang-name">{{item.name}}</text>
+            <text class="tiny">{{item.nativeName}}</text>
+          </view>
+          <text class="tiny">{{item.desc}}</text>
+        </view>
+      </view>
+      <!-- 纯装饰箭头，不绑事件 -->
+      <text class="arrow">›</text>
+    </view>
+
+    <!-- 进度条：pct 由 JS 算好（已通过阶段 / 总阶段） -->
+    <view class="lang-progress">
+      <view class="row">
+        <text class="tiny">已通过 {{item.passed}}/{{item.total}} 阶段</text>
+        <text class="tiny">{{item.currentName}}</text>
+      </view>
+      <!-- bar 是灰色轨道，bar-inner 是宽度按百分比变化的填充条 -->
+      <view class="bar">
+        <view class="bar-inner" style="width: {{item.pct}}%; background: {{item.accent}}"></view>
+      </view>
+    </view>
+  </view>
+
+  <!-- 底部说明文字 -->
+  <view class="tip">练习句从题库洗牌轮换，不会天天重复；练多少记多少。</view>
+</view>
+
+<!-- ============ 母语选择浮层（wx:if 控制显隐，不渲染就没有节点） ============ -->
+<!-- mask：半透明遮罩，点击遮罩本身也能关闭 -->
+<view wx:if="{{showNative}}" class="mask" bindtap="closeNative">
+  <!-- catchtap：阻止事件冒泡，点面板内部不会触发遮罩的关闭 -->
+  <view class="sheet" catchtap="noop">
+    <text class="title">选择你的母语</text>
+    <text class="muted">练习其他语种时会用母语显示译文；练母语本身不显示译文。</text>
+
+    <!-- 母语选项列表 -->
+    <view class="native-list">
+      <!-- 每项：点中即生效；active 类名表示当前选中 -->
+      <view
+        wx:for="{{nativeOptions}}"
+        wx:key="code"
+        class="native-item {{item.code === nativeCode ? 'active' : ''}}"
+        data-code="{{item.code}}"
+        bindtap="pickNative"
+      >
+        <text>{{item.name}}</text>
+        <!-- wx:if 只给选中项渲染「当前」小标签 -->
+        <text wx:if="{{item.code === nativeCode}}" class="pill">当前</text>
+      </view>
+    </view>
+
+    <!-- button：小程序按钮组件，自带点击态；block 让它占满一行 -->
+    <button class="btn primary block" bindtap="closeNative">确定</button>
+  </view>
+</view>

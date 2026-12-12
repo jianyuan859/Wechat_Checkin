@@ -1,0 +1,81 @@
+/* pages/practice/practice.wxss */
+.top { display: flex; flex-direction: column; gap: 16rpx; }
+
+.sentence {
+  display: block;
+  font-size: 40rpx;
+  line-height: 1.6;
+  font-weight: 600;
+  letter-spacing: .5rpx;
+}
+.trans {
+  display: block;
+  margin-top: 16rpx;
+  font-size: 27rpx;
+  color: #64748B;
+  line-height: 1.6;
+}
+
+.demo-card { display: flex; flex-direction: column; gap: 16rpx; }
+.demo-row { display: flex; gap: 20rpx; }
+.demo-row .btn { flex: 1; }
+
+.record-card {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 16rpx;
+  padding: 40rpx 32rpx;
+}
+
+.mic {
+  width: 160rpx;
+  height: 160rpx;
+  border-radius: 50%;
+  background: #EEF2FF;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: all .2s ease;
+}
+.mic.on { background: #DC2626; box-shadow: 0 0 0 16rpx rgba(220, 38, 38, .12); }
+.mic-icon { font-size: 56rpx; color: #4F46E5; line-height: 1; }
+.mic.on .mic-icon { color: #FFFFFF; }
+
+.rec-hint { font-size: 26rpx; }
+.err { font-size: 24rpx; color: #DC2626; text-align: center; line-height: 1.6; }
+
+.score-row { display: flex; align-items: baseline; gap: 8rpx; }
+.score { font-size: 76rpx; font-weight: 700; line-height: 1; }
+
+.metrics { display: flex; flex-direction: column; gap: 18rpx; margin: 28rpx 0 8rpx; }
+.metric { display: flex; flex-direction: column; gap: 8rpx; }
+.metric-num { font-size: 24rpx; color: #475569; font-weight: 600; }
+
+.hint-warn {
+  margin-top: 16rpx;
+  background: #FEF2F2;
+  border-radius: 16rpx;
+  padding: 18rpx 22rpx;
+  font-size: 24rpx;
+  color: #B91C1C;
+  line-height: 1.6;
+}
+
+.note { display: block; margin-top: 16rpx; line-height: 1.7; }
+
+.coverage { margin-top: 18rpx; }
+.coverage .tiny { display: block; margin-bottom: 10rpx; color: #475569; line-height: 1.6; }
+
+.gate-hint { margin-top: 14rpx; }
+.gate-hint .tiny { color: #B45309; line-height: 1.6; }
+.gate-tip { display: block; margin-top: 16rpx; text-align: center; }
+
+.play-mine { margin-top: 24rpx; }
+.skip-btn { margin-top: 16rpx; }
+
+.actions { display: flex; gap: 20rpx; margin-top: 20rpx; }
+.actions .btn { flex: 1; }
+
+.actions-only { padding-top: 8rpx; }
+.actions-only .actions { margin-top: 0; }

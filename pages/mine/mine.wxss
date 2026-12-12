@@ -1,0 +1,77 @@
+/* pages/mine/mine.wxss */
+.profile { display: flex; flex-direction: column; gap: 28rpx; }
+.avatar {
+  width: 96rpx;
+  height: 96rpx;
+  border-radius: 50%;
+  background: #EEF2FF;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 40rpx;
+}
+
+.stats { display: flex; gap: 12rpx; }
+.stat {
+  flex: 1;
+  background: #F8FAFC;
+  border-radius: 18rpx;
+  padding: 20rpx 0;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 6rpx;
+}
+.stat-num { font-size: 34rpx; font-weight: 700; color: #0F172A; }
+
+.setting { display: flex; align-items: center; justify-content: space-between; }
+.native-name { font-size: 27rpx; font-weight: 600; color: #4F46E5; }
+
+.section-head {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  padding: 8rpx 32rpx 0;
+}
+
+.lang { display: flex; flex-direction: column; gap: 20rpx; }
+.lang-name { font-size: 30rpx; font-weight: 700; }
+
+.stage-row { display: flex; flex-wrap: wrap; gap: 12rpx; }
+.stage-chip {
+  flex: 0 0 calc(25% - 9rpx);
+  box-sizing: border-box;
+  border-radius: 16rpx;
+  padding: 14rpx 8rpx;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 4rpx;
+  background: #F1F5F9;
+}
+.stage-chip.done { background: #DCFCE7; }
+.stage-chip.open { background: #EEF2FF; }
+.chip-name { font-size: 23rpx; font-weight: 600; }
+.chip-sub { font-size: 19rpx; color: #64748B; }
+.stage-chip.done .chip-sub { color: #16A34A; }
+.stage-chip.lock { opacity: .6; }
+
+.rec { display: flex; flex-direction: column; gap: 12rpx; }
+.rec-body { display: flex; align-items: center; gap: 16rpx; }
+.rec-text { flex: 1; font-size: 27rpx; color: #334155; line-height: 1.5; }
+
+.play-btn {
+  flex: none;
+  width: 64rpx;
+  height: 64rpx;
+  border-radius: 50%;
+  background: #EEF2FF;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+.play-btn.on { background: #4F46E5; }
+.play-icon { font-size: 24rpx; color: #4F46E5; line-height: 1; }
+.play-btn.on .play-icon { color: #FFFFFF; }
+
+.go { margin-top: 20rpx; }
